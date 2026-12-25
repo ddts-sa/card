@@ -202,10 +202,10 @@
 </template>
 <script>
 (function(){
-  /* Runs once per visit. A tap skips it. The card underneath is always loaded and complete. */
+  /* Plays every time the card is opened; not on refresh or Back. A tap skips it. The card underneath is always loaded and complete. */
   var HOLD = 3650, still = false;
   try { still = matchMedia("(prefers-reduced-motion: reduce)").matches; } catch(e){}
-  try { if (sessionStorage.getItem("ddts-intro")) return; sessionStorage.setItem("ddts-intro","1"); } catch(e){}
+  try { var nav = performance.getEntriesByType("navigation")[0]; if (nav && (nav.type === "reload" || nav.type === "back_forward")) return; } catch(e){}
   if (location.hash === "#nointro" || !Element.prototype.animate) return;
   var box = document.createElement("div"); box.id = "intro"; box.setAttribute("aria-hidden","true");
   box.appendChild(document.getElementById("intro-t").content.cloneNode(true));
@@ -236,15 +236,23 @@
     })(performance.now());
   }
   box.addEventListener("click", finish);
-  if (still){ /* phones set to "Reduce Motion": show the finished logo, no movement */
-    box.querySelectorAll(".seg,.br,.ln path,.tr path").forEach(function(p){ p.style.strokeDashoffset = 0; });
-    box.querySelectorAll(".bar").forEach(function(p){ p.style.cssText = "stroke-dasharray:none;opacity:1"; });
-    box.querySelector(".red").style.clipPath = "none"; box.querySelector(".full").style.opacity = 1; box.querySelector(".nm").style.opacity = 1;
-    timer = setTimeout(finish, 1100);
-  } else {
-    requestAnimationFrame(function(){ box.classList.add("go"); });
-    timer = setTimeout(finish, HOLD);
+  /* a scanner app may load the page before it is on screen: wait until it is really visible */
+  function start(){
+    if (still){ /* phones set to "Reduce Motion": show the finished logo, no movement */
+      box.querySelectorAll(".seg,.br,.ln path,.tr path").forEach(function(p){ p.style.strokeDashoffset = 0; });
+      box.querySelectorAll(".bar").forEach(function(p){ p.style.cssText = "stroke-dasharray:none;opacity:1"; });
+      box.querySelector(".red").style.clipPath = "none"; box.querySelector(".full").style.opacity = 1; box.querySelector(".nm").style.opacity = 1;
+      timer = setTimeout(finish, 1100);
+    } else {
+      requestAnimationFrame(function(){ box.classList.add("go"); });
+      timer = setTimeout(finish, HOLD);
+    }
   }
+  if (document.visibilityState === "hidden"){
+    document.addEventListener("visibilitychange", function on(){
+      if (document.visibilityState !== "hidden"){ document.removeEventListener("visibilitychange", on); start(); }
+    });
+  } else start();
 })();
 </script>
 <!-- DDTS intro animation: end -->
