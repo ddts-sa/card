@@ -1,0 +1,11 @@
+BEGIN:VCARD
+VERSION:3.0
+N;CHARSET=UTF-8:Basha;Mehaboob;;;
+FN;CHARSET=UTF-8:Mehaboob Basha
+ORG;CHARSET=UTF-8:Design and Digital Technology Saudi Company Ltd. (DDTS)
+TITLE:EDMS Manager
+TEL;TYPE=CELL,VOICE,PREF:+966551542780
+EMAIL;TYPE=INTERNET,WORK,PREF:mehaboob@ddts.com
+URL:https://www.ddts.com
+ADR;TYPE=WORK:;;8760 King Abdulaziz Rd;Al Jubail;Eastern Province;35513;Saudi Arabia
+END:VCARD
