@@ -1,0 +1,12 @@
+BEGIN:VCARD
+VERSION:3.0
+N;CHARSET=UTF-8:Shi;Caroline;;;
+FN;CHARSET=UTF-8:Caroline Shi
+NICKNAME;CHARSET=UTF-8:石宁宁
+ORG;CHARSET=UTF-8:Design and Digital Technology Saudi Company Ltd. (DDTS)
+TITLE:General Manager
+TEL;TYPE=CELL,VOICE,PREF:+8613813819133
+EMAIL;TYPE=INTERNET,WORK,PREF:carolineshi@ddts.com
+URL:https://www.ddts.com
+ADR;TYPE=WORK:;;8760 King Abdulaziz Rd;Al Jubail;Eastern Province;35513;Saudi Arabia
+END:VCARD

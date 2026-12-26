@@ -1,0 +1,13 @@
+BEGIN:VCARD
+VERSION:3.0
+N;CHARSET=UTF-8:Ye;Kathy;;;
+FN;CHARSET=UTF-8:Kathy Ye
+NICKNAME;CHARSET=UTF-8:叶萍
+ORG;CHARSET=UTF-8:Design and Digital Technology Saudi Company Ltd. (DDTS)
+TITLE:Chief Executive Officer
+TEL;TYPE=CELL,VOICE,PREF:+966502430633
+TEL;TYPE=CELL,VOICE:+8613708431475
+EMAIL;TYPE=INTERNET,WORK,PREF:kathy@ddts.com
+URL:https://www.ddts.com
+ADR;TYPE=WORK:;;8760 King Abdulaziz Rd;Al Jubail;Eastern Province;35513;Saudi Arabia
+END:VCARD

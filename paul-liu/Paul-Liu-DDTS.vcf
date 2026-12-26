@@ -1,0 +1,13 @@
+BEGIN:VCARD
+VERSION:3.0
+N;CHARSET=UTF-8:Liu;Paul;;;
+FN;CHARSET=UTF-8:Paul Liu
+NICKNAME;CHARSET=UTF-8:刘鹏军
+ORG;CHARSET=UTF-8:Design and Digital Technology Saudi Company Ltd. (DDTS)
+TITLE:Business Director
+TEL;TYPE=CELL,VOICE,PREF:+966537222754
+TEL;TYPE=CELL,VOICE:+8615195802539
+EMAIL;TYPE=INTERNET,WORK,PREF:paulliu@ddts.com
+URL:https://www.ddts.com
+ADR;TYPE=WORK:;;8760 King Abdulaziz Rd;Al Jubail;Eastern Province;35513;Saudi Arabia
+END:VCARD

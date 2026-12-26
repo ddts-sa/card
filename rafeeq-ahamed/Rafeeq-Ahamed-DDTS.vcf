@@ -1,0 +1,11 @@
+BEGIN:VCARD
+VERSION:3.0
+N;CHARSET=UTF-8:Ahamed;Rafeeq;;;
+FN;CHARSET=UTF-8:Rafeeq Ahamed
+ORG;CHARSET=UTF-8:Design and Digital Technology Saudi Company Ltd. (DDTS)
+TITLE:Business Manager
+TEL;TYPE=CELL,VOICE,PREF:+966571090793
+EMAIL;TYPE=INTERNET,WORK,PREF:rafeeq@ddts.com
+URL:https://www.ddts.com
+ADR;TYPE=WORK:;;8760 King Abdulaziz Rd;Al Jubail;Eastern Province;35513;Saudi Arabia
+END:VCARD
