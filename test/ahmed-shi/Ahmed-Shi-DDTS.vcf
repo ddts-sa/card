@@ -1,0 +1,12 @@
+BEGIN:VCARD
+VERSION:3.0
+N;CHARSET=UTF-8:Shi;Ahmed;;;
+FN;CHARSET=UTF-8:Ahmed Shi
+NICKNAME;CHARSET=UTF-8:石春生
+ORG;CHARSET=UTF-8:Design and Digital Technology Saudi Company Ltd. (DDTS)
+TITLE:Administrative Manager
+TEL;TYPE=CELL,VOICE,PREF:+966554560668
+EMAIL;TYPE=INTERNET,WORK,PREF:ahmedshi@ddts.com
+URL:https://www.ddts.com
+ADR;TYPE=WORK:;;8760 King Abdulaziz Rd;Al Jubail;Eastern Province;35513;Saudi Arabia
+END:VCARD
